@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cápsula de Vida</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #f2f2f2;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #ccc;
+        }
+        nav {
+            background-color: #e6e6e6;
+            padding: 10px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            border-bottom: 1px solid #ccc;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        section {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        h2 {
+            color: #444;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 5px;
+        }
+        footer {
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 15px 0;
+            margin-top: 40px;
+            border-top: 2px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Cápsula de Vida</h1>
+    </header>
+
+    <nav>
+        <a href="#objetivo">Nuestro objetivo</a>
+        <a href="#uv">La luz ultravioleta</a>
+        <a href="#camas">Las camas calientes</a>
+        <a href="#discusion">Discusión</a>
+        <a href="#conclusion">Conclusión</a>
+    </nav>
+
+    <section id="objetivo">
+        <h2>Nuestro objetivo</h2>
+        <p>Contenido aquí...</p>
+    </section>
+
+    <section id="uv">
+        <h2>La luz ultravioleta</h2>
+        <p>Contenido aquí...</p>
+    </section>
+
+    <section id="camas">
+        <h2>Las camas calientes</h2>
+        <p>Contenido aquí...</p>
+    </section>
+
+    <section id="discusion">
+        <h2>Discusión</h2>
+        <p>Contenido aquí...</p>
+    </section>
+
+    <section id="conclusion">
+        <h2>Conclusión</h2>
+        <p>Contenido aquí...</p>
+    </section>
+
+    <footer>
+        <p>&copy; Cápsula de Vida - 2025</p>
+    </footer>
+
+</body>
+</html>
